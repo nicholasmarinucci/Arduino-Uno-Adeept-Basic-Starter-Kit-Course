@@ -5,7 +5,6 @@ void setup() {
 pinMode (ledPin, OUTPUT); // configures ledPin to output
 Serial.begin(600); //Starts the serial monitor at 600 BPS rate
 Serial.println("Setup complete, Starting loop"); //Prints what's in the parentheses to serial monitor
-Serial.print("Loading..."); //Prints what's in the parenthesis to the serial monitor
 delay(2000); //Waits 2 seconds
 }
 
