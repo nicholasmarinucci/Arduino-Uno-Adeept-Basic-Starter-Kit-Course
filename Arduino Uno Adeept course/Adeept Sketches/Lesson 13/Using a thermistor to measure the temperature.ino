@@ -13,7 +13,7 @@ void setup() {
   lcd.print ("www.adeept.com"); //Print to LCD "www.adeept.com"
   lcd.setCursor (3, 1); //Sets cursor to column 2, row 1
   lcd.print ("Temp:"); //Print to LCD "Temp:"
-  lcd.setCursor (11, 1); //Sets cursor to column 13, row 1
+  lcd.setCursor (12, 1); //Sets cursor to column 13, row 1
   lcd.print ("C"); //Print to LCD "C"
 }
 
