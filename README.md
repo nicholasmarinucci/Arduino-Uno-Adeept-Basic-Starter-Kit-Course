@@ -1,7 +1,7 @@
 # Adeept Sketches
 
 Arduino UNO sketches from the Adeept Basic Starter Kit for Arduino UNO R3 (V1.0) course.
-The course PDF (Adeept_Basic_Starter_Kit_for_Arduino_UNO_R3-V1.0.pdf) is included in this folder. It has 23 lessons, and each lesson has one sketch in its own folder. These are my working sketches after following this beginner course, the very first thing I did that developed my love for microcontrollers. Most the sketches are commented line by line, and some have a few minor changes, etc, different pins or calibration values. Feel free to use any of this code to help you if you are doing the same course or something similar.
+The course PDF (Adeept_Basic_Starter_Kit_for_Arduino_UNO_R3-V1.0.pdf) is included in this folder. It has 23 lessons, and each lesson has one sketch in its own folder. These are my working sketches after following this beginner course, the very first thing I did that developed my love for microcontrollers. Most the sketches are commented line by line, and some have a few minor changes, etc, different pins, values or calibration values. Feel free to use any of this code to help you if you are doing the same course or something similar.
 
 The "Sketches precompiled" folder contains all the programs in the previous directory, pre-compiled into .hex files ready for flashing onto chips with avrdude, for advanced users. Useful for cli machines or quick and easy testing.
 
