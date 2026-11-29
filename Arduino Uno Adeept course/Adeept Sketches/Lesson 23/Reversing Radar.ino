@@ -30,7 +30,7 @@ void loop()
   redval = map (distance, 0, 50, 0, 255); //Colour values equal to a scaled down version of the 50cm ultrasonic input
   analogWrite (red, redval); //Red val as it is
   greenval = map (distance, 0, 50, 0, 255);
-  analogWrite (green, (!greenval)); //Greenval opposite to the redval
+  analogWrite (green, (!greenval)); //Greenval bitwise opposite to the redval
   blueval = map (distance, 0, 50, 0, 255);
   analogWrite (blue, blueval*1.1); //Blueval as it is but times 1.1
   delay (100); //Wait a bit in between to avoid arduino board from "crashing:
