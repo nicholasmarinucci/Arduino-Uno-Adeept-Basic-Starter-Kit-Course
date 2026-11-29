@@ -1,4 +1,4 @@
-int ledPin = 13; //Sets pin 13 to the pin the LED is connected to (Inbuilt pin 13 LED)
+int ledPin = 11; //Sets pin 11 to the pin the LED is connected to
 int PWMval = 0; //A new variable named PWMval and set to "0"
 
 void setup() {
