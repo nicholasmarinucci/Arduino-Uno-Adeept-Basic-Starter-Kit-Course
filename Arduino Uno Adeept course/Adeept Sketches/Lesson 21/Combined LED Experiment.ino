@@ -1,56 +1,39 @@
-const int buttonA = 1;
-const int buttonB = 2;
-const int buttonC = 3;
+const int buttonA = 2;
+const int buttonB = 3;
+const int buttonC = 7;
 const int ledA = 4;
 const int ledB = 5;
 const int ledC = 6;
 const int beeper = 8;
-int a = 0;
-int b = 0;
-int c = 0;
 
 void setup() {
-  // put your setup code here, to run once:
- pinMode (buttonA, INPUT_PULLUP);
- pinMode (buttonB, INPUT_PULLUP);
- pinMode (buttonC, INPUT_PULLUP);
- pinMode (ledA, OUTPUT);
- pinMode (ledB, OUTPUT);
- pinMode (ledC, OUTPUT);
- pinMode (beeper, OUTPUT);
- digitalWrite (ledA, LOW);
- digitalWrite (ledB, LOW);
- digitalWrite (ledC, LOW);
- digitalWrite (beeper, LOW);
+  pinMode(buttonA, INPUT_PULLUP);
+  pinMode(buttonB, INPUT_PULLUP);
+  pinMode(buttonC, INPUT_PULLUP);
+  pinMode(ledA, OUTPUT);
+  pinMode(ledB, OUTPUT);
+  pinMode(ledC, OUTPUT);
+  pinMode(beeper, OUTPUT);
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
- int a = digitalRead (buttonA);
- int b = digitalRead (buttonB);
- int c = digitalRead (buttonC);
+  int a = digitalRead(buttonA);
+  int b = digitalRead(buttonB);
+  int c = digitalRead(buttonC);
 
-if (a == LOW) {
-    digitalWrite(ledA, HIGH);
-    tone (beeper, 438);
- } else {
-    digitalWrite(ledA, LOW);
-    noTone (beeper);
-  }
+  // Turn each LED on or off directly (LOW = pressed = true = HIGH)
+  digitalWrite(ledA, a == LOW);
+  digitalWrite(ledB, b == LOW);
+  digitalWrite(ledC, c == LOW);
 
-if (b == LOW) {
-    digitalWrite(ledB, HIGH);
-    tone (beeper, 793);
- } else {
-    digitalWrite(ledB, LOW);
-    noTone (beeper);
-  }
-
-if (c == LOW) {
-    digitalWrite(ledC, HIGH);
-    tone (beeper, 2160);
- } else {
-    digitalWrite(ledC, LOW);
-    noTone (beeper);
+  // Only one tone decision per loop
+  if (a == LOW) {
+    tone(beeper, 438);
+  } else if (b == LOW) {
+    tone(beeper, 793);
+  } else if (c == LOW) {
+    tone(beeper, 2160);
+  } else {
+    noTone(beeper);
   }
 }
